@@ -33,5 +33,20 @@
         "@deepseek-ai/dsh-client-ui-conversation"
       ]
     }
-  }
+  },
+  "description": "Share the current DSH session as Markdown, a single-file HTML page, or a PNG long image.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "markdown",
+    "html",
+    "png"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PretttyC/dsh-session-share.git"
+  },
+  "homepage": "https://github.com/PretttyC/dsh-session-share#readme"
 }
