@@ -14,6 +14,16 @@
 
 `浅色 / 深色` 只影响网页与图片：网页把主题写进文件（`data-theme`），图片按同一套配色绘制；Markdown 是纯文本，没有主题开关。默认跟随当前界面主题。
 
+## 安装
+
+这个仓库本身就是一个 DSH bundle 包，克隆下来后把目录作为 bundle 安装即可：
+
+```bash
+git clone https://github.com/PretttyC/dsh-session-share.git
+```
+
+然后在 DSH 里用插件管理安装该目录（`plugin_manager` 的 `install_bundle`，target 指向克隆出来的绝对路径）。装好后刷新页面，会话右上角的工具区会出现分享图标；Host 半的路由随 bundle 一起加载。
+
 ## 保存
 
 点「保存」时先让用户选位置，再由能写文件的一方落盘：
@@ -45,7 +55,7 @@ lib/share-model.js    会话事件 → 分享模型（纯函数）
 lib/share-markdown.js 模型 → Markdown
 lib/share-html.js     模型 → 单文件 HTML（自带轻量 Markdown 渲染器）
 lib/dsh-ui.js         dsh-ui 组件块 → HTML / Markdown
-client.js             输入框按钮 + 预览对话框 + Canvas 长图
+client.js             右上角分享按钮 + 预览对话框 + Canvas 长图
 locale/{en,zh}.json   插件面板文案
 ```
 
@@ -68,4 +78,4 @@ locale/{en,zh}.json   插件面板文案
 
 ## 主题适配
 
-对话框、按钮与开关全部走 DSH 主题 token：主按钮用品牌色（深色下为近白、浅色下为近黑），文字取 `--dsw-alias-bg-base` 反相，因此在两套主题下都保持高对比；复选框不用原生外观，改为 token 绘制的方框 + 勾选图标，避免深色模式下出现白底方块。导出的 Markdown / HTML / PNG 固定为浅色排版，便于在任意客户端阅读与打印。
+对话框、按钮与开关全部走 DSH 主题 token：主按钮用品牌色（深色下为近白、浅色下为近黑），文字取 `--dsw-alias-bg-base` 反相，因此在两套主题下都保持高对比；复选框不用原生外观，改为 token 绘制的方框 + 勾选图标，避免深色模式下出现白底方块。导出的网页与图片可以固定浅色或深色（默认跟随当前界面），HTML 在没有任何主题标记时仍按 `prefers-color-scheme` 自动切换；Markdown 是纯文本，排版交给阅读它的客户端。
