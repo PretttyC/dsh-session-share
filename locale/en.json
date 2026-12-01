@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session share",
+    "description": "Exports the current session as Markdown, a single-file web page, or an image.",
+    "detail": "docs/DETAIL.md"
+  }
+}

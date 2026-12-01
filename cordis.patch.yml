@@ -1,0 +1,3 @@
+- insert:
+    - id: session-share
+      name: '@local/dsh-session-share'

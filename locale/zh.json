@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话分享",
+    "description": "把当前会话导出为 Markdown、单文件网页或图片。",
+    "detail": "docs/DETAIL.md"
+  }
+}

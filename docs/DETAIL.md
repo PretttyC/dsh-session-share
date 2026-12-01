@@ -1,0 +1,1 @@
+![The share dialog opened from the composer, with Markdown, web page and image tabs](preview.svg)
