@@ -376,7 +376,7 @@ window.__ModuleLoader__.load({
 
     function ShareDialog({ sessionId, onClose }) {
       const t = translate();
-      const [tab, setTab] = React.useState('markdown');
+      const [tab, setTab] = React.useState('html');
       // Off by default: a share should read like the conversation, not the log.
       const [tools, setTools] = React.useState(false);
       const [reasoning, setReasoning] = React.useState(false);
@@ -698,7 +698,7 @@ window.__ModuleLoader__.load({
       return typeof createPortal === 'function' ? createPortal(overlay, document.body) : overlay;
     }
 
-    const TAB_ITEMS = [['markdown', 'tabMarkdown'], ['html', 'tabHtml'], ['image', 'tabImage']];
+    const TAB_ITEMS = [['html', 'tabHtml'], ['markdown', 'tabMarkdown'], ['image', 'tabImage']];
     const THEME_ITEMS = [['light', 'themeLight'], ['dark', 'themeDark']];
     const LINK_BUTTON = {
       border: 'none', background: 'transparent', padding: 0, cursor: 'pointer', color: 'var(--dsw-alias-brand-primary)',
