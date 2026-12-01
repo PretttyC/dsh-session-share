@@ -48,5 +48,6 @@
     "type": "git",
     "url": "https://github.com/PretttyC/dsh-session-share.git"
   },
-  "homepage": "https://github.com/PretttyC/dsh-session-share#readme"
+  "homepage": "https://github.com/PretttyC/dsh-session-share#readme",
+  "license": "MIT"
 }

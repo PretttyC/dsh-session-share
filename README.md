@@ -2,7 +2,7 @@
 
 [![ci](https://github.com/PretttyC/dsh-session-share/actions/workflows/ci.yml/badge.svg)](https://github.com/PretttyC/dsh-session-share/actions/workflows/ci.yml)
 ![dsh](https://img.shields.io/badge/DSH-web%20profile-4c6ef5)
-[![license](https://img.shields.io/badge/license-not%20set-lightgrey)](#许可证)
+[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **把当前 DSH 会话分享成 Markdown、单文件网页，或一张可以直接发到聊天里的 PNG 长图。**
 
@@ -119,4 +119,4 @@ node --check client.js          # 浏览器半
 
 ## 许可证
 
-仓库目前没有附 LICENSE 文件。要在自己的项目里使用、修改或分发，请先联系作者确认授权。
+[MIT](LICENSE) © 2026 PretttyC
